@@ -1,0 +1,18 @@
+filters:
+  and:
+    - note.type == "инструкция"
+properties:
+  note.system:
+    displayName: Система
+  note.status:
+    displayName: Статус
+  note.updated:
+    displayName: Обновлено
+views:
+  - type: table
+    name: Инструкции
+    order:
+      - file.name
+      - note.system
+      - note.status
+      - note.updated

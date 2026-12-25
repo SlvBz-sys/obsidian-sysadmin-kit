@@ -1,0 +1,24 @@
+filters:
+  and:
+    - note.type == "сервер"
+properties:
+  note.ip:
+    displayName: IP
+  note.os:
+    displayName: ОС
+  note.criticality:
+    displayName: Критичность
+  note.status:
+    displayName: Статус
+  note.audit:
+    displayName: Аудит
+views:
+  - type: table
+    name: Серверы
+    order:
+      - file.name
+      - note.ip
+      - note.os
+      - note.criticality
+      - note.status
+      - note.audit

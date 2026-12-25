@@ -1,0 +1,34 @@
+// .stignore — шаблон для Syncthing
+// Файл лежит в корне папки, которую синхронизирует Syncthing.
+// Синтаксис: https://docs.syncthing.net/users/ignoring.html
+//
+// (?d) — Syncthing может удалить файл, если удаляется его папка (безопасное удаление)
+// (?i) — регистронезависимое сравнение
+// !    — исключение из игнора (перебивает предыдущие правила)
+// //   — комментарий
+
+// --- Служебные папки Obsidian ---
+(?d).obsidian
+(?d).trash
+
+// --- Служебные папки Syncthing ---
+(?d).stfolder
+(?d).stversions
+
+// --- Локальные инструменты / кэш ---
+(?d).copilot
+(?d).opencode
+
+// --- Часто встречающийся мусор ОС ---
+(?d).DS_Store
+(?d)Thumbs.db
+(?d)desktop.ini
+
+// Если нужно синхронизировать настройки Obsidian, но без локального состояния,
+// закомментируйте строку (?d).obsidian выше и раскомментируйте блок ниже:
+//
+// !.obsidian
+// (?d).obsidian/workspace.json
+// (?d).obsidian/workspace-mobile.json
+// (?d).obsidian/cache
+// (?d).obsidian/plugins/*/data.json

@@ -1,0 +1,18 @@
+filters:
+  and:
+    - note.type == "план"
+properties:
+  note.status:
+    displayName: Статус
+  note.priority:
+    displayName: Приоритет
+  note.updated:
+    displayName: Обновлено
+views:
+  - type: table
+    name: Планы
+    order:
+      - file.name
+      - note.status
+      - note.priority
+      - note.updated
